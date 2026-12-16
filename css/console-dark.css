@@ -1,0 +1,38 @@
+/* Saspire console-dark — uniform theme for Tailwind-era pages (pricing, blog, webshop, legal, 404) */
+:root{--bg:#080b12;--panel:#0c1119;--raised:#1c2230;--line:#1b2433;--line-strong:#333c4d;--text:#eef3fb;--muted:#8d9ab2;--accent:#2f80ed;--accent2:#56a3f5;--green:#28c76f}
+html{background:#080b12}
+body{background-color:var(--bg)!important;background-image:radial-gradient(1100px 760px at 86% -4%,rgba(47,128,237,.22),rgba(47,128,237,0) 62%)!important;background-repeat:no-repeat!important;color:var(--text)!important;font-family:ui-sans-serif,"Segoe UI",system-ui,-apple-system,sans-serif!important}
+h1,h2,h3,h4,h5,h6{font-family:"Space Grotesk",ui-sans-serif,sans-serif!important;letter-spacing:-0.02em;color:var(--text)}
+a{color:var(--accent2)}
+::selection{background:#2f80ed;color:#fff}
+
+/* surfaces */
+.bg-white,.bg-slate-50,.bg-gray-50,.bg-blue-50,.bg-green-50,.bg-orange-50,.bg-purple-50,.bg-rose-50,.bg-teal-50,.bg-yellow-50{background-color:var(--panel)!important}
+.bg-slate-50\/90{background-color:rgba(8,11,18,.86)!important;backdrop-filter:blur(10px)}
+.bg-blue-900{background-color:var(--panel)!important}
+.bg-gray-900,.bg-yellow-900{background-color:#05070c!important}
+.bg-blue-100,.bg-green-100,.bg-orange-100,.bg-purple-100,.bg-red-100,.bg-rose-100,.bg-teal-100{background-color:var(--raised)!important}
+.bg-gradient-to-br,.bg-linear-to-br{background-image:none!important;background-color:var(--panel)!important}
+.bg-yellow-400{background-color:var(--accent)!important;color:#fff!important}
+
+/* text */
+.text-gray-800,.text-gray-900,.text-blue-900,.text-green-900,.text-orange-900,.text-purple-900,.text-rose-900,.text-teal-900,.text-yellow-900,.text-green-800,.text-red-800,.text-yellow-800\/80{color:var(--text)!important}
+.text-gray-700,.text-gray-600,.text-gray-500,.text-gray-400,.text-gray-300,.text-blue-800\/80,.text-blue-700,.text-blue-200,.text-blue-100,.text-yellow-200{color:var(--muted)!important}
+.text-blue-400{color:var(--accent2)!important}
+.text-green-500{color:var(--green)!important}
+.text-yellow-400{color:#ffb838!important}
+.text-white{color:#fff!important}
+
+/* borders & shadows */
+.border,.border-2,.border-b,.border-b-2,.border-t,.border-gray-100,.border-gray-200,.border-gray-300,.border-blue-900{border-color:var(--line)!important}
+.border-gray-600,.border-gray-700{border-color:var(--line-strong)!important}
+.shadow-sm,.shadow-md,.shadow-lg,.shadow-2xl{box-shadow:0 8px 24px rgba(0,0,0,.35)!important}
+
+/* common component accents on these pages */
+.bg-blue-600,.bg-blue-700,.hover\:bg-blue-700:hover,.hover\:bg-blue-800:hover{background-color:var(--accent)!important;color:#fff!important}
+input,textarea,select{background-color:var(--panel)!important;color:var(--text)!important;border-color:var(--line-strong)!important}
+
+/* white anchor-buttons become accent buttons */
+a.bg-white{background-color:var(--accent)!important;color:#fff!important}
+a.bg-white *{color:#fff!important}
+a.bg-blue-900{background-color:var(--accent)!important;color:#fff!important}
