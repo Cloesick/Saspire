@@ -36,3 +36,6 @@ input,textarea,select{background-color:var(--panel)!important;color:var(--text)!
 a.bg-white{background-color:var(--accent)!important;color:#fff!important}
 a.bg-white *{color:#fff!important}
 a.bg-blue-900{background-color:var(--accent)!important;color:#fff!important}
+
+/* body carries utility classes on some pages: force the uniform ground */
+body.bg-white,body.bg-slate-50,body.bg-gray-50{background-color:var(--bg)!important;background-image:radial-gradient(1100px 760px at 86% -4%,rgba(47,128,237,.22),rgba(47,128,237,0) 62%)!important}
